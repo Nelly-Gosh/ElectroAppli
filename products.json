@@ -1,0 +1,373 @@
+[
+  {
+    "image": "iphone_14.png",
+    "name": "iPhone 14",
+    "price": 999,
+    "rating": 4.5,
+    "category": "Phones"
+  },
+  {
+    "image": "laptop.jpg",
+    "name": "Laptop",
+    "price": 799,
+    "rating": 4.0,
+    "category": "Computers"
+  },
+  {
+    "image": "washingmachine.jpg",
+    "name": "Washing Machine",
+    "price": 499,
+    "rating": 4.3,
+    "category": "Appliances"
+  },
+  {
+    "image": "coffemaker.jpg",
+    "name": "Coffee Maker",
+    "price": 99,
+    "rating": 4.1,
+    "category": "Appliances"
+  },
+  {
+    "image": "airconditiner.jpg",
+    "name": "Air Conditioner",
+    "price": 599,
+    "rating": 4.6,
+    "category": "Appliances"
+  },
+  {
+    "image": "bluetooth.png",
+    "name": "Bluetooth Speaker",
+    "price": 49,
+    "rating": 4.2,
+    "category": "Accessories"
+  },
+  {
+    "image": "iphone_watch.png",
+    "name": "Smart Watch",
+    "price": 199,
+    "rating": 4.4,
+    "category": "Accessories"
+  },
+  {
+    "image": "plazmtv.jpg",
+    "name": "Smart TV",
+    "price": 1200,
+    "rating": 4.7,
+    "category": "Electronics"
+  },
+  {
+    "image": "electericcooker.jpg",
+    "name": "Electric Cooker",
+    "price": 399,
+    "rating": 4.3,
+    "category": "Appliances"
+  },
+  {
+    "image": "heater.jpg",
+    "name": "Heater",
+    "price": 599,
+    "rating": 4.5,
+    "category": "Appliances"
+  },
+  {
+    "image": "headset.png",
+    "name": "Wireless Headphones",
+    "price": 149,
+    "rating": 4.0,
+    "category": "Accessories"
+  },
+  {
+    "image": "blender.png",
+    "name": "Blender",
+    "price": 299,
+    "rating": 4.1,
+    "category": "Appliances"
+  },
+  {
+    "image": "kettle.jpg",
+    "name": "Electric Kettle",
+    "price": 79,
+    "rating": 3.9,
+    "category": "Appliances"
+  },
+  {
+    "image": "iron.webp",
+    "name": "Electric Iron",
+    "price": 399,
+    "rating": 4.2,
+    "category": "Appliances"
+  },
+  {
+    "image": "stoveoven.webp",
+    "name": "Stove Oven",
+    "price": 89,
+    "rating": 4.0,
+    "category": "Appliances"
+  },
+  {
+    "image": "toaster.png",
+    "name": "Toaster",
+    "price": 39,
+    "rating": 3.8,
+    "category": "Appliances"
+  },
+  {
+    "image": "mixer.png",
+    "name": "Food Mixer",
+    "price": 69,
+    "rating": 4.0,
+    "category": "Appliances"
+  },
+  {
+    "image": "vacuumcleaner.jpg",
+    "name": "Vacuum Cleaner",
+    "price": 299,
+    "rating": 4.4,
+    "category": "Appliances"
+  },
+  {
+    "image": "preserver.png",
+    "name": "Food Preserver",
+    "price": 19,
+    "rating": 3.5,
+    "category": "Appliances"
+  },
+  {
+    "image": "standingfan.jpg",
+    "name": "Standing Fan",
+    "price": 99,
+    "rating": 4.1,
+    "category": "Appliances"
+  },
+  {
+    "image": "microwave.jpg",
+    "name": "Microwave",
+    "price": 129,
+    "rating": 4.0,
+    "category": "Appliances"
+  },
+  {
+    "image": "airpurifier.jpg",
+    "name": "Air Purifier",
+    "price": 29,
+    "rating": 4.3,
+    "category": "Appliances"
+  },
+  {
+    "image": "dishwasher.jpg",
+    "name": "Dish Washer",
+    "price": 89,
+    "rating": 4.2,
+    "category": "Appliances"
+  },
+  {
+    "image": "deepfreezer.jpeg",
+    "name": "Deep Freezer",
+    "price": 299,
+    "rating": 4.0,
+    "category": "Appliances"
+  },
+  {
+    "image": "dryer.jpg",
+    "name": "Dryer",
+    "price": 79,
+    "rating": 3.8,
+    "category": "Appliances"
+  },
+  {
+    "image": "foodprocesser.png",
+    "name": "Food Processor",
+    "price": 399,
+    "rating": 4.1,
+    "category": "Appliances"
+  },
+  {
+    "image": "fan.jpeg",
+    "name": "Fan",
+    "price": 59,
+    "rating": 4.0,
+    "category": "Appliances"
+  },
+  {
+    "image": "phones.png",
+    "name": "Smart Phone",
+    "price": 499,
+    "rating": 4.2,
+    "category": "Phones"
+  },
+  {
+    "image": "computer.jpg",
+    "name": "Computer",
+    "price": 149,
+    "rating": 4.1,
+    "category": "Computers"
+  },
+  {
+    "image": "jug.jpeg",
+    "name": "Stainless Jug",
+    "price": 249,
+    "rating": 4.0,
+    "category": "Appliances"
+  },
+  {
+    "image": "waterproof.webp",
+    "name": "Waterproof MP",
+    "price": 149,
+    "rating": 3.1,
+    "category": "Accessories"
+  },
+  {
+    "image": "wireless earbud.webp",
+    "name": "Wireless Earbud",
+    "price": 249,
+    "rating": 4.0,
+    "category": "Accessories"
+  },
+  {
+    "image": "freeyond.jpg",
+    "name": "Freeyond Phone",
+    "price": 249,
+    "rating": 3.0,
+    "category": "Phones"
+  },
+  {
+    "image": "itel.jpg",
+    "name": "Itel",
+    "price": 249,
+    "rating": 3.0,
+    "category": "Phones"
+  },
+  {
+    "image": "note13.jpg",
+    "name": "note13",
+    "price": 249,
+    "rating": 3.0,
+    "category": "Phones"
+  },
+  {
+    "image": "poco.jpg",
+    "name": "Poco",
+    "price": 249,
+    "rating": 3.0,
+    "category": "Phones"
+  },
+  {
+    "image": "redmi.jpg",
+    "name": "Redmi1",
+    "price": 249,
+    "rating": 3.0,
+    "category": "Phones"
+  },
+  {
+    "image": "redmi2.jpg",
+    "name": "Redmi2",
+    "price": 249,
+    "rating": 3.0,
+    "category": "Phones"
+  },
+  {
+    "image": "redmiA3.jpg",
+    "name": "RedmiA3",
+    "price": 249,
+    "rating": 3.0,
+    "category": "Phones"
+  },
+  {
+    "image": "samsung galaxy.jpg",
+    "name": "Samsung Galaxy",
+    "price": 249,
+    "rating": 3.0,
+    "category": "Phones"
+  },
+  {
+    "image": "samsung.jpg",
+    "name": "Samsung",
+    "price": 249,
+    "rating": 3.0,
+    "category": "Phones"
+  },
+  {
+    "image": "tecno pop.jpg",
+    "name": "Tecno Pop",
+    "price": 249,
+    "rating": 4.0,
+    "category": "Phones"
+  },
+  {
+    "image": "tecno.jpg",
+    "name": "Tecno",
+    "price": 249,
+    "rating": 3.0,
+    "category": "Phones"
+  },
+  {
+    "image": "laptop1.jpg",
+    "name": "Laptop1",
+    "price": 799,
+    "rating": 4.0,
+    "category": "Laptop"
+  },
+  {
+    "image": "laptop2.jpg",
+    "name": "Laptop2",
+    "price": 799,
+    "rating": 4.0,
+    "category": "Laptop"
+  },
+  {
+    "image": "laptop3.jpg",
+    "name": "Laptop3",
+    "price": 799,
+    "rating": 4.0,
+    "category": "Laptop"
+  },
+  {
+    "image": "laptop4.jpg",
+    "name": "Laptop4",
+    "price": 799,
+    "rating": 4.0,
+    "category": "Laptop"
+  },
+  {
+    "image": "laptop5.jpg",
+    "name": "Laptop5",
+    "price": 799,
+    "rating": 4.0,
+    "category": "Laptop"
+  },
+  {
+    "image": "laptop6.jpg",
+    "name": "Laptop6",
+    "price": 799,
+    "rating": 4.0,
+    "category": "Laptop"
+  },
+  {
+    "image": "laptop7.jpg",
+    "name": "Laptop7",
+    "price": 799,
+    "rating": 4.0,
+    "category": "Laptop"
+  },
+  {
+    "image": "laptop8.jpg",
+    "name": "Laptop8",
+    "price": 799,
+    "rating": 4.0,
+    "category": "Laptop"
+  },
+  {
+    "image": "laptop9.jpg",
+    "name": "Laptop9",
+    "price": 799,
+    "rating": 4.0,
+    "category": "Laptop"
+  },
+    {
+      "image": "laptop10.jpg",
+      "name": "Laptop10",
+      "price": 799,
+      "rating": 4.0,
+      "category": "Laptop"
+    }
+]

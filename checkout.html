@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout</title>
+    <link rel="stylesheet" href="./css/checkout.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="navbar">
+        <!-- Logo Section -->
+        <div class="logo">
+          <h2>Electro <span class="red">Appli</span></h2>
+        </div>
+
+        <!-- Links Section -->
+        <div class="nav-links" id="navbar-links">
+          <a href="./index.html">Home</a>
+          <a href="./products.html">Products</a>
+          <a href="./contact.html">Contact</a>
+        </div>
+
+        <!-- Icons Section -->
+        <div class="nav-icons">
+          <a href="./login.html"><i class="fa fa-user icons"></i></a>
+
+          <div class="cart-icon" id="cart-icon">
+            <a href="./checkout.html">
+              <i class="fa fa-shopping-cart icons"></i>
+            </a>
+
+            <span class="count">0</span>
+          </div>
+
+          <div class="heart-icon">
+            <i class="fa fa-heart icons"></i>
+            <span class="count">3</span>
+            <!-- Change 3 to dynamic value later -->
+          </div>
+        </div>
+        <div class="menu-toggle">
+          <!-- Hamburger icons -->
+          <div class="bars" id="bars">
+            <i class="fa fa-bars"></i>
+          </div>
+          <div class="close" id="close">
+            <i class="fa fa-times"></i>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <section class="shopping-section">
+      <div class="cart-section">
+        <h1>SHOPPING CART</h1>
+        <div class="cart-container">
+          <div class="cart-img">
+            <img src="./images/bluetooth.png" alt="" />
+          </div>
+          <h4>Bluetooth</h4>
+          <span>$25.00</span>
+          <div class="quantity-con">
+            <button class="add"><i class="fas fa-plus"></i></button>
+            <div class="quantity">1</div>
+            <button class="minus"><i class="fas fa-minus"></i></button>
+          </div>
+          <button class="remove"><i class="fas fa-trash"></i></button>
+        </div>
+      </div>
+      <div class="checkout-container">
+        <h3>Cart Totals</h3>
+        <div class="checkout-item">
+          <div>
+            <p>Subtotal:</p>
+            <span>$45.00</span>
+          </div>
+          <div>
+            <p>Shipping:</p>
+            <span>$7.00</span>
+          </div>
+          <div>
+            <p>Total:</p>
+            <span>$52.00</span>
+          </div>
+        </div>
+
+        <button class="checkout-btn">Proceed to checkout</button>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="footer-logo">
+        <h2>Electro <span class="red">Appli</span></h2>
+      </div>
+      <div class="footer-info">
+        <div class="contact">
+          <h3>Address</h3>
+          <p>Electro Appli ,130 Arizona 85502 ,United state</p>
+          <h3>Mail Us</h3>
+          <p>admin@info.com</p>
+          <h3>Contact</h3>
+          <p>(123)-645-2345</p>
+        </div>
+        <div class="footer-account">
+          <h3>YOUR ACCOUNT</h3>
+          <p>Personal info</p>
+          <p>Order</p>
+          <p>Credit slip</p>
+          <p>Addresses</p>
+        </div>
+        <div class="company-info">
+          <h3>OUR COMPANY</h3>
+          <p>Delivery</p>
+          <p>Legal Notice</p>
+          <p>Terms and conditions</p>
+          <p>About Us</p>
+          <p>Secure Payment</p>
+          <p>Contact us</p>
+        </div>
+        <div class="newsletter">
+          <input type="email" placeholder="Your email" />
+          <button>Subscribe</button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2024 Electro Appli. All rights reserved.</p>
+        <div class="policy-links">
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">GitHub</a>
+        </div>
+      </div>
+    </footer>
+    <script>
+      const navbarLinks = document.getElementById("navbar-links");
+      const closeIcon = document.getElementById("close");
+      const barIcon = document.getElementById("bars");
+      barIcon.addEventListener("click", () => {
+        navbarLinks.classList.add("active");
+        barIcon.style.display = "none";
+        closeIcon.style.display = "flex";
+      });
+      closeIcon.addEventListener("click", () => {
+        navbarLinks.classList.remove("active");
+        closeIcon.style.display = "none";
+        barIcon.style.display = "flex";
+      });
+    </script>
+
+    <script src="./js/all.js"></script>
+  </body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+  * {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  display: flex;
+  background-color: black;
+  justify-content: space-between;
+  color: whitesmoke;
+  padding: 20px;
+  align-items: center;
+  position: relative;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 10px;
+}
+
+.navbar-links li {
+  list-style-type: none;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: whitesmoke;
+}
+
+.navbar h1 {
+  color: red;
+}
+
+.download {
+  width: 100px;
+  height: 30px;
+  border-radius: 30px;
+  border: 2px solid red;
+  background-color: transparent;
+  color: white;
+}
+
+.bars,.close {
+  display: none;
+  width: 30px;
+  height: 30px;
+  background-color: red;
+  padding: 5px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .bars {
+    display: block;
+  }
+
+  .navbar-links {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-in-out;
+  }
+
+  .navbar-links.active {
+    max-height: 300px; /* Adjust based on content */
+  }
+}
+
+  </style>
+  <body>
+    <nav>
+      <div class="navbar">
+        <h1 id="text">DIZME</h1>
+        <div class="bars" id="bars">
+          <i class="fa fa-bars"></i>
+        </div>
+        <div class="close" id="close">
+          <i class="fa fa-times"></i>
+        </div>
+        <ul class="navbar-links" id="navbar-links">
+          <li><a href="">Home</a></li>
+          <li><a href="">About</a></li>
+          <li><a href="">Profolio</a></li>
+          <li><a href="">Service</a></li>
+          <li><a href="">Blog</a></li>
+          <li><a href="">Contact</a></li>
+          <li>
+            <a href=""><button class="download">Download CV</button></a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+    <section>
+      <h1>My Portfolio</h1>
+    </section>
+    <script src="./js/all.js"></script>
+    <script src="./js/navbar.js"></script>
+  </body>
+</html>

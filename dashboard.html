@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Customer Dashboard - Electro Appli</title>
+    <link rel="stylesheet" href="./css/dashboard.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <script src="./js/dashboard.js"></script>
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <header class="mobile-header">
+        <div class="logo">Electro <span class="red">Appli</span></div>
+        <div class="menu-icons">
+          <i id="menu-open" class="fas fa-bars"></i>
+          <i id="menu-close" class="fas fa-times"></i>
+        </div>
+      </header>
+
+      <aside class="sidebar">
+        <div class="logo">
+          <h2>Electro <span class="red">Appli</span></h2>
+        </div>
+        <ul>
+          <li data-target="overview">
+            <i class="fas fa-chart-pie"></i> Overview
+          </li>
+          <li data-target="account-info">
+            <i class="fas fa-user"></i> Account Info
+          </li>
+          <li data-target="my-orders"><i class="fas fa-box"></i> My Orders</li>
+          <li data-target="address-book">
+            <i class="fas fa-map-marker-alt"></i> Address Book
+          </li>
+          <li data-target="wishlist"><i class="fas fa-heart"></i> Wishlist</li>
+          <li data-target="support"><i class="fas fa-headset"></i> Support</li>
+          <li data-target="logout">
+            <i class="fas fa-sign-out-alt"></i> Logout
+          </li>
+        </ul>
+      </aside>
+
+      <main class="main-panel">
+        <!-- Place this inside your <body> inside .main-panel -->
+        <div class="dashboard-sections">
+          <section class="section active" id="overview">
+            <div class="overview">
+              <h1>Welcome, <span id="user">Josh</span></h1>
+              <h2>My Dashboard</h2>
+              <div class="cards">
+                <div class="card">
+                  <h4>Orders</h4>
+                  <p>3 Active</p>
+                </div>
+                <div class="card">
+                  <h4>Wishlist</h4>
+                  <p>7 Items</p>
+                </div>
+                <div class="card">
+                  <h4>Pending Reviews</h4>
+                  <p>2 Products</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="recent-orders">
+              <h3>Recent Orders</h3>
+              <table>
+                <thead>
+                  <tr>
+                    <th>Order ID</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                    <th>Total</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>#2051</td>
+                    <td>10 Jul 2025</td>
+                    <td><span class="status shipped">Shipped</span></td>
+                    <td>$75.00</td>
+                  </tr>
+                  <tr>
+                    <td>#2048</td>
+                    <td>05 Jul 2025</td>
+                    <td><span class="status pending">Pending</span></td>
+                    <td>$49.99</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- Account Info -->
+          <section id="account-info" class="section">
+            <h2 class="account-title">Account Information</h2>
+            <div class="account-card">
+              <div class="profile-image">
+                <img
+                  src="https://i.pravatar.cc/150?img=12"
+                  alt="User Profile Picture"
+                />
+              </div>
+              <div class="profile-details">
+                <p><strong>Name:</strong> John Doe</p>
+                <p><strong>Email:</strong> johndoe@example.com</p>
+                <p><strong>Phone:</strong> +1 234 567 8900</p>
+                <p>
+                  <strong>Address:</strong> 123 Main Street, Los Angeles, CA
+                </p>
+                <p><strong>Member Since:</strong> January 2023</p>
+              </div>
+              <button class="editProfile-btn" type="submit">
+                <i class="fas fa-edit"></i> Edit Profile
+              </button>
+            </div>
+            <div class="account-modal">
+              <div class="modal-content">
+                <div class="modal-title">
+                  <h2>Account Information</h2>
+                  <i class="fas fa-times close-edit"></i>
+                </div>
+
+                <form action="">
+                  <label for="">Profile Picture</label>
+                  <input type="file" name="" id="" />
+                  <label for="">Name</label>
+                  <input type="text" />
+                  <label for="email">Email</label>
+                  <input type="email" name="" id="" />
+                  <label for="">Phone Number</label>
+                  <input type="tel" name="" id="">
+                
+                  <button type="reset" class="save-btn">Save Changes</button>
+                </form>
+              </div>
+            </div>
+          </section>
+
+          <!-- My Orders -->
+          <section id="my-orders" class="section">
+            <div class="order-header">
+              <h2>My Orders</h2>
+              <p>Track and manage your recent purchases</p>
+            </div>
+            <!-- Filter Dropdown -->
+            <div class="order-filter">
+              <label for="statusFilter">Filter by Status:</label>
+              <select id="statusFilter" onchange="filterOrders()">
+                <option value="all">All</option>
+                <option value="delivered">Delivered</option>
+                <option value="in-progress">In Transit</option>
+                <option value="cancelled">Cancelled</option>
+              </select>
+            </div>
+            <div id="orderContainer">
+              <div class="order-card">
+                <div class="order-summary">
+                  <img src="./images/headset.png" alt="Product Image" />
+                  <div class="order-details">
+                    <h3>Wireless Headphones</h3>
+                    <p>Order #: 32456789</p>
+                    <p>Placed on: July 20, 2025</p>
+                    <span class="status delivered">Delivered</span>
+                  </div>
+                </div>
+                <div class="order-actions">
+                  <p>Total: <strong>$120.00</strong></p>
+                  <button class="btn" onclick="openModal('detailsModal')">
+                    View Details
+                  </button>
+                  <button class="red-btn">Buy Again</button>
+                </div>
+              </div>
+
+              <div class="order-card">
+                <div class="order-summary">
+                  <img src="./images/laptop9.jpg" alt="Product Image" />
+                  <div class="order-details">
+                    <h3>Laptop Toshiba"</h3>
+                    <p>Order #: 98765432</p>
+                    <p>Placed on: July 15, 2025</p>
+                    <span class="status in-progress">In Transit</span>
+                  </div>
+                </div>
+                <div class="order-actions">
+                  <p>Total: <strong>$380.00</strong></p>
+                  <button class="btn" onclick="openModal('trackModal')">
+                    Track Package
+                  </button>
+                  <button class="red-btn">Cancel</button>
+                </div>
+              </div>
+
+              <div class="order-card">
+                <div class="order-summary">
+                  <img src="./images/blender.png" alt="Product Image" />
+                  <div class="order-details">
+                    <h3>Blender</h3>
+                    <p>Order #: 32456789</p>
+                    <p>Placed on: July 20, 2025</p>
+                    <span class="status delivered">Delivered</span>
+                  </div>
+                </div>
+                <div class="order-actions">
+                  <p>Total: <strong>$120.00</strong></p>
+                  <button class="btn" onclick="openModal('detailsModal')">
+                    View Details
+                  </button>
+                  <button class="red-btn">Buy Again</button>
+                </div>
+              </div>
+
+              <div class="order-card">
+                <div class="order-summary">
+                  <img src="./images/iphone_14.png" alt="Product Image" />
+                  <div class="order-details">
+                    <h3>Iphone12"</h3>
+                    <p>Order #: 98765432</p>
+                    <p>Placed on: July 15, 2025</p>
+                    <span class="status in-progress">In Transit</span>
+                  </div>
+                </div>
+                <div class="order-actions">
+                  <p>Total: <strong>$380.00</strong></p>
+                  <button class="btn" onclick="openModal('trackModal')">
+                    Track Package
+                  </button>
+                  <button class="red-btn">Cancel</button>
+                </div>
+              </div>
+            </div>
+            <!-- Pagination -->
+            <div class="pagination" id="pagination"></div>
+            <!-- Track Modal -->
+            <div class="modal" id="trackModal">
+              <div class="modal-content">
+                <span class="close" onclick="closeModal('trackModal')"
+                  >&times;</span
+                >
+                <h3>Tracking Package</h3>
+                <p>Tracking info will appear here.</p>
+              </div>
+            </div>
+
+            <!-- Details Modal -->
+            <div class="modal" id="detailsModal">
+              <div class="modal-content">
+                <span class="close" onclick="closeModal('detailsModal')"
+                  >&times;</span
+                >
+                <h3>Order Details</h3>
+                <p>Detailed order info will go here.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Address Book -->
+          <section id="address-book" class="section">
+            <h2>Address Book</h2>
+
+            <div class="address-cards">
+              <div class="address-card">
+                <div class="address-header">
+                  <h3>Home Address</h3>
+                  <button class="edit-btn" onclick="openAddressModal('edit')">
+                    <i class="fas fa-edit"></i> Edit
+                  </button>
+                </div>
+                <p>John Doe</p>
+                <p>123 Main Street</p>
+                <p>Lagos, Nigeria</p>
+                <p>+234 812 345 6789</p>
+              </div>
+            </div>
+
+            <button class="add-address-btn" onclick="openAddressModal('add')">
+              <i class="fas fa-plus"></i> Add New Address
+            </button>
+          </section>
+
+          <!-- Address Modal -->
+          <div id="address-modal" class="modal">
+            <div class="modal-content">
+              <span class="close" onclick="closeAddressModal()">&times;</span>
+              <h3 id="modal-title">Add Address</h3>
+              <form id="address-form">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter full name" required />
+
+                <label>Street Address</label>
+                <input type="text" placeholder="Enter address" required />
+
+                <label>City</label>
+                <input type="text" placeholder="Enter city" required />
+
+                <label>Phone</label>
+                <input type="tel" placeholder="Enter phone number" required />
+
+                <button type="submit">Save Address</button>
+              </form>
+            </div>
+          </div>
+          <!-- Wishlist -->
+          <section id="wishlist" class="section">
+            <h2>My Wishlist</h2>
+            <div class="icons">
+              <div class="cart-icon" id="cart-icon">
+                <a href="./checkout.html">
+                  <i class="fa fa-shopping-cart icons"></i>
+                </a>
+
+                <span class="count">0</span>
+              </div>
+
+              <div class="heart-icon">
+                <i class="fa fa-heart icons"></i>
+                <span class="count">3</span>
+                <!-- Change 3 to dynamic value later -->
+              </div>
+            </div>
+
+            <div class="product-list">
+              <div class="container" id="product-list">
+                <div class="product-card">
+                  <img src="images/blender.png" />
+                  <h3>Blender</h3>
+                  <p>Price: $986</p>
+                  <p>Rating:</p>
+                  <div class="add-container">
+                    <button
+                      class="add-to-cart"
+                      data-name="${product.name}"
+                      data-price="${product.price}"
+                      data-image="images/${product.image}"
+                    >
+                      Add to Cart
+                    </button>
+                    <i class="fa fa-heart"></i>
+                  </div>
+                </div>
+
+                <div class="product-card">
+                  <img src="images/heater.jpg" />
+                  <h3>Heater</h3>
+                  <p>Price: $986</p>
+                  <p>Rating:</p>
+                  <div class="add-container">
+                    <button
+                      class="add-to-cart"
+                      data-name="${product.name}"
+                      data-price="${product.price}"
+                      data-image="images/${product.image}"
+                    >
+                      Add to Cart
+                    </button>
+                    <i class="fa fa-heart"></i>
+                  </div>
+                </div>
+
+                <div class="product-card">
+                  <img src="images/blender.png" />
+                  <h3>Blender</h3>
+                  <p>Price: $986</p>
+                  <p>Rating:</p>
+
+                  <div class="add-container">
+                    <button
+                      class="add-to-cart"
+                      data-name="${product.name}"
+                      data-price="${product.price}"
+                      data-image="images/${product.image}"
+                    >
+                      Add to Cart
+                    </button>
+                    <i class="fa fa-heart"></i>
+                  </div>
+                </div>
+
+                <!-- Products will be dynamically inserted here -->
+              </div>
+            </div>
+          </section>
+
+          <!-- Support -->
+          <section id="support" class="section">
+            <div class="support-section">
+              <div class="support-header">
+                <h2>Need Help?</h2>
+                <p>
+                  We're here to assist you. Find answers or get in touch with
+                  our support team.
+                </p>
+              </div>
+
+              <div class="support-content">
+                <!-- Contact Cards -->
+                <div class="support-card">
+                  <i class="fas fa-envelope"></i>
+                  <h3>Email Support</h3>
+                  <p>
+                    Reach out to us via email and we’ll get back within 24
+                    hours.
+                  </p>
+                  <a href="mailto:support@electroappli.com" class="support-btn"
+                    >Send Email</a
+                  >
+                </div>
+
+                <div class="support-card">
+                  <i class="fas fa-comments"></i>
+                  <h3>Live Chat</h3>
+                  <p>Chat with our support team for quick assistance.</p>
+                  <a href="#" class="support-btn">Start Chat</a>
+                </div>
+
+                <div class="support-card">
+                  <i class="fas fa-phone"></i>
+                  <h3>Call Us</h3>
+                  <p>Available from 9AM - 5PM (Mon - Fri)</p>
+                  <p><strong>+1 234 567 8900</strong></p>
+                </div>
+              </div>
+
+              <!-- FAQ Section -->
+              <div class="faq-section">
+                <h3>Frequently Asked Questions</h3>
+                <details>
+                  <summary>How do I track my order?</summary>
+                  <p>
+                    You can track your order from the 'My Orders' page in your
+                    account dashboard.
+                  </p>
+                </details>
+                <details>
+                  <summary>Can I return a product?</summary>
+                  <p>
+                    Yes, you can return products within 7 days. Visit the
+                    returns page for more info.
+                  </p>
+                </details>
+                <details>
+                  <summary>How do I cancel my order?</summary>
+                  <p>
+                    You can cancel your order before it’s shipped. Go to 'My
+                    Orders' to cancel.
+                  </p>
+                </details>
+              </div>
+            </div>
+          </section>
+
+          <!-- Logout -->
+          <section id="logout" class="section">
+            <div class="logout-container">
+              <h3>Are you sure you want to logout?</h3>
+              <div class="logout-btn">
+                <button class="logout">LOGOUT</button>
+                <button class="cancel">CANCEL</button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
